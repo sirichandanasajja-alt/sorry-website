@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Forgive Me?</title>
+
+<style>
+
+body{
+    text-align:center;
+    font-family:"Comic Sans MS";
+    background:#ffd9ec;
+    padding-top:120px;
+}
+
+h1{
+    font-size:45px;
+    color:#ff1a75;
+}
+
+button{
+    padding:12px 25px;
+    font-size:20px;
+    border:none;
+    border-radius:25px;
+    cursor:pointer;
+}
+
+#yes{
+    background:#4CAF50;
+    color:white;
+}
+
+#no{
+    background:#ff4d4d;
+    color:white;
+    position:absolute;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<h1>Will You Forgive Me? 💖</h1>
+
+<br>
+
+<button id="yes" onclick="window.location.href='thankyou Nana.html'">Yes ❤️</button>
+
+
+<button id="no">No 😜</button>
+
+<script>
+
+var noButton = document.getElementById("no");
+
+noButton.addEventListener("mouseover", function(){
+    var x = Math.random()*500;
+    var y = Math.random()*400;
+
+    noButton.style.left = x + "px";
+    noButton.style.top = y + "px";
+});
+
+</script>
+<button onclick="window.location.href='thankyou Nana.html'">Yes ❤️</button>
+</body>
+</html>
